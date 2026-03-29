@@ -1,0 +1,31 @@
+# Arduino build output
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Arduino IDE temp/cache
+*.bak
+*.tmp
+.arduino15/
+.arduino-create/
+
+# Arduino IDE 2.x
+.cache/
+
+# Libraries (if managed externally)
+# libraries/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
